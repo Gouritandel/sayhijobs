@@ -1,4 +1,4 @@
-export const WHATSAPP_URL = 'https://wa.me/919090909131?text=Hi';
+export const WHATSAPP_URL = 'https://wa.me/919606148202?text=Hi';
 
 export const JOBS = [
   { title: 'Relationship Officer', company: 'HDFC Bank', city: 'Mumbai', type: 'Full-time', exp: 'Experienced' },
