@@ -3,7 +3,7 @@
 ## Product intent & audience
 
 - SayHiJobs: AI-powered WhatsApp recruitment chatbot by Neuro Transformers (existing product, no backend/chatbot to build).
-- Site is a single-page promotional landing site (Vite + React + Tailwind) whose sole goal: convert job seekers into WhatsApp chatbot users via CTA links to `https://wa.me/919090909131?text=Hi`.
+- Site is a single-page promotional landing site (Vite + React + Tailwind) whose sole goal: convert job seekers into WhatsApp chatbot users via CTA links to `https://wa.me/919606148202?text=Hi`.
 - Audience: Indian job seekers, freshers and experienced candidates, in banking/finance/sales and full-time roles.
 
 ## Brand personality & voice
