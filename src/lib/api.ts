@@ -1,4 +1,4 @@
-import { JOBS } from './constants';
+import { COLLEGES, JOBS } from './constants';
 
 export interface Job {
   _id?: string;
@@ -20,5 +20,30 @@ export async function fetchJobs(): Promise<Job[]> {
     return jobs.length ? jobs : JOBS;
   } catch {
     return JOBS;
+  }
+}
+
+export interface LeaderboardEntry {
+  _id?: string;
+  name: string;
+  city: string;
+  state?: string;
+  stream?: string;
+  hires: number;
+  offers: number;
+  fresherHires: number;
+  avgPackage?: number;
+  rank?: number;
+}
+
+export async function fetchLeaderboard(): Promise<LeaderboardEntry[]> {
+  try {
+    const res = await fetch(`${API_URL}/api/leaderboard`);
+    if (!res.ok) throw new Error(`API ${res.status}`);
+    const colleges = (await res.json()) as LeaderboardEntry[];
+    if (!colleges.length) throw new Error('Empty leaderboard');
+    return colleges;
+  } catch {
+    return COLLEGES.map((c, i) => ({ ...c, rank: i + 1 }));
   }
 }

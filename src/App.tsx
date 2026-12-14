@@ -1,6 +1,7 @@
 import { Navbar } from '@/components/Navbar';
 import { Hero } from '@/components/Hero';
 import { JobTicker } from '@/components/JobTicker';
+import { Leaderboard } from '@/components/Leaderboard';
 import { HowItWorks } from '@/components/HowItWorks';
 import { AboutFeatures } from '@/components/AboutFeatures';
 import { JobsCompanies } from '@/components/JobsCompanies';
@@ -15,6 +16,7 @@ function App() {
       <main>
         <Hero />
         <JobTicker />
+        <Leaderboard />
         <HowItWorks />
         <AboutFeatures />
         <JobsCompanies />

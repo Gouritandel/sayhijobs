@@ -6,6 +6,7 @@ import { WhatsAppButton } from './WhatsAppButton';
 const LINKS = [
   { label: 'How it works', href: '#how-it-works' },
   { label: 'Features', href: '#features' },
+  { label: 'Leaderboard', href: '#leaderboard' },
   { label: 'Jobs', href: '#jobs' },
   { label: 'FAQs', href: '#faqs' },
 ];
